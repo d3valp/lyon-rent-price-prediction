@@ -1,0 +1,13 @@
+{
+  "best_model": "linear_regression",
+  "results": {
+    "linear_regression": {
+      "mae_eur": 77.8,
+      "r2": 0.964
+    },
+    "random_forest": {
+      "mae_eur": 115.84,
+      "r2": 0.932
+    }
+  }
+}
